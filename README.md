@@ -60,7 +60,7 @@ Tambahkan fork ini pada `package.json` kamu:
 ```json
 {
   "dependencies": {
-    "@whiskeysockets/baileys": "github:OmhcSilence/baileys"
+    "@whiskeysockets/baileys": "github:ajaziki480-cell/baileys"
   }
 }
 ```
@@ -74,7 +74,7 @@ npm install
 Atau langsung lewat terminal:
 
 ```bash
-npm install @whiskeysockets/baileys@github:OmhcSilence/baileys
+npm install @whiskeysockets/baileys@github:ajaziki480-cell/baileys
 ```
 
 <br/>
